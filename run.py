@@ -8,6 +8,8 @@ from src.application.orchestrator import PipelineOrchestrator
 from src.api.server import broadcast_frame_to_websockets, broadcast_event_to_websockets
 from src.utils.observability import logger
 
+import utils.transport
+import utils.session
 def main():
     parser = argparse.ArgumentParser(description="Stadium Visitor Recurrent Recognition System")
     parser.add_argument(

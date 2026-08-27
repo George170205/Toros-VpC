@@ -12,6 +12,8 @@ from src.domain import SystemConfiguration, PersonStatus, Camera
 from src.persistence import DatabaseService, UnitOfWork
 from src.utils.observability import logger, metrics
 
+import utils.transport
+import utils.session
 # Configurar FastAPI
 app = FastAPI(title="Stadium Visitor Recognition System API", version="1.0.0")
 
